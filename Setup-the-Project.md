@@ -15,7 +15,7 @@ iMeets was build, and created using CodeAssist software, to import it you need t
 10. Run, and build the project by clicking the run button on the top.
 
 ### Configuration Files
-| File name       | Required |
-|  -------------- | -------- |
-| app-config.json |  yes     |
-| libraries.json  |  yes     |
+| File name       | Required | Description |
+|  -------------- | -------- | ----------- |
+| app-config.json |  yes     | This file is the main configuration of the project used by CodeAssist. This file contains the package name, version, and project config of iMeets. |
+| libraries.json  |  yes     | ```libraries.json``` contains all libraries used by iMeets since CodeAssist doesnt used Gradle, this file is used to. |
