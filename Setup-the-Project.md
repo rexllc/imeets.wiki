@@ -1,7 +1,7 @@
 # Import using CodeAssist
 iMeets was build, and created using CodeAssist software, to import it you need to have installed CodeAssist on your device and must be the latest version as always.
 
-### Importing Process
+### Importing & Setup Process
 
 1. Download or Clone iMeets repo.
 2. After you've done. Extract the files.
@@ -13,3 +13,9 @@ iMeets was build, and created using CodeAssist software, to import it you need t
 8. Wait until the indexing is finished.
 9. Test the project.
 10. Run, and build the project by clicking the run button on the top.
+
+### Configuration Files
+| File name       | Required |
+|  -------------- | -------- |
+| app-config.json |  yes     |
+| libraries.json  |  yes     |
