@@ -7,4 +7,9 @@ iMeets was build, and created using CodeAssist software, to import it you need t
 2. After you've done. Extract the files.
 3. Open CodeAssist and select Project Path.
 4. Choose the project where you have extracted the iMeets contents.
-5. Open the project and you're done. Enjoy building such a great application.
+5. You will see the list of project in CodeAssist home page.
+6. Select the iMeets on the list.
+7. Open the project.
+8. Wait, after indexing is finished.
+9. Test the project.
+10. Run, and build the project by clicking the run button on the top.
