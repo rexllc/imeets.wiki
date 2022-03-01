@@ -19,3 +19,7 @@ iMeets was build, and created using CodeAssist software, to import it you need t
 |  -------------- | -------- | ----------- |
 | app-config.json |  yes     | This file is the main configuration of the project used by CodeAssist. This file contains the package name, version, and project config of iMeets. |
 | libraries.json  |  yes     | ```libraries.json``` contains all libraries used by iMeets since CodeAssist doesnt used Gradle, this file is used to. |
+
+### Firebase Configuration
+iMeets repository doesn't include ```google-services.json``` file. You need to create a new Firebase project, and enable Authentication, Firestore, Cloud Storage, Analytics, Remote Config, Cloud Messaging, and Dynamic Links. Also, the App Check. Add SHA-256 of the app to App Check Dashboard. Download ```google-services.json``` file, and copy and paste to your project inside /app/*.
+> (asterisk) where your file will be added.
